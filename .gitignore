@@ -1,0 +1,13 @@
+# Copyrighted ebooks & generated outputs
+*.azw3
+*.epub
+*.mobi
+*.fb2
+
+# Working directories & caches
+work/
+.pov_work/
+.venv/
+__pycache__/
+*.pyc
+*.log
